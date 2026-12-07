@@ -79,5 +79,8 @@
   "browserslist": [
     "last 2 versions",
     "ie 11"
-  ]
+  ],
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  }
 }
